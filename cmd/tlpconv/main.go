@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/northlighthq/tlpconv"
+	"github.com/windgatesh/tlpconv"
 )
 
 const usage = "usage: tlpconv <profile.tlp>..."

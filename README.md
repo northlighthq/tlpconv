@@ -38,7 +38,7 @@ Bitvise key manager must be exported in OpenSSH format and added with `IdentityF
 ### Command line
 
 ```sh
-go install github.com/northlighthq/tlpconv/cmd/tlpconv@latest
+go install github.com/windgatesh/tlpconv/cmd/tlpconv@latest
 
 tlpconv work.tlp home.tlp >> ~/.ssh/config
 ```
@@ -80,6 +80,6 @@ tlpconv/
 
 The `.tlp` format was worked out from files saved by Bitvise 9.69. Profiles from other
 versions may fail with `ErrUnknownFormat`; please open an
-[issue](https://github.com/northlighthq/tlpconv/issues) if yours does.
+[issue](https://github.com/windgatesh/tlpconv/issues) if yours does.
 
 Not affiliated with Bitvise Limited. Released under the [MIT license](LICENSE).
