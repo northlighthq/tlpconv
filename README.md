@@ -13,7 +13,7 @@
 
 Bitvise stores each profile in an undocumented binary `.tlp` file. tlpconv reads those files
 and writes the equivalent `Host` blocks for `~/.ssh/config`, so the same connections work
-from OpenSSH, Boreal or any other client that reads it.
+from OpenSSH, Windgate or any other client that reads it.
 
 - **Library first.** `ParseFile` returns a `Profile`, `Format` turns a list of them into
   `ssh_config` text.
